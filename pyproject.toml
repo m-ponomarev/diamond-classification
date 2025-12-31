@@ -1,0 +1,40 @@
+[project]
+name = "diamond-classification"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dvc>=3.65.0",
+    "fire>=0.7.1",
+    "kagglehub>=0.3.13",
+    "lightning>=2.6.0",
+    "mlflow>=3.8.1",
+    "onnxscript>=0.5.7",
+    "pillow>=12.0.0",
+    "torch>=2.9.1",
+    "torchvision>=0.24.1",
+    "transformers>=4.57.3",
+]
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.5.1",
+    "ruff>=0.14.10",
+]
+
+[tool.ruff]
+line-length = 100
+format = { docstring-code-format = true }
+
+[tool.ruff.lint]
+select = [
+    # pycodestyle
+    "E", "W",
+    # Pyflakes
+    "F",
+    # isort
+    "I",
+]
+
+pycodestyle = { max-doc-length = 105 }

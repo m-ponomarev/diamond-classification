@@ -1,0 +1,6 @@
+name: cnn
+num_classes: 8
+lr: 1e-3
+weight_decay: 1e-4
+model_path: "models/cnn/"
+model_onnx_name: "cnn_classifier.onnx"

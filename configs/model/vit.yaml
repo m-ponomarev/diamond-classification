@@ -1,0 +1,7 @@
+name: vit
+num_classes: 8
+lr: 3e-5
+weight_decay: 1e-4
+pretrained_model: google/vit-base-patch16-224-in21k
+model_path: "models/vit/"
+model_onnx_name: "vit_classifier.onnx"
